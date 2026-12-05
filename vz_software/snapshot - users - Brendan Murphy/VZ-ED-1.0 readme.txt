@@ -1,0 +1,22 @@
+VZ-ED 1.0 - a full-screen text editor for the VZ200 / VZ300
+VZ-ED now does bold and underline! Type *bold* or _underline_ or select from the menu, and it shows on screen, even in the plain 32x16 text mode. 
+How? The VZ only has one text colour set at a time, so VZ-ED switches between green and orange while the TV beam is drawing each line. Bold words turn orange, and underlined words get an orange line under them. It appears when you pause typing.
+Guy suggested a word processor with lowercase, bold and underline for the 256x192 mods, so that's in there too. If VZ-ED finds an Australian or German hi-res mod at start-up, you get a hi-res display with real lowercase, proper bold and proper underlines.
+Also new:
+- Light green or dark green screen
+- Undo, bookmarks, go to line and word count
+- Edit text files up to 64K
+- Open BASIC programs as text, edit them, and save them back as real programs
+- Hex viewer for everything else
+- Save as PDF, with real bold and underline
+- Printing, with bold and underline on Epson printers
+- Drop-down menus and a whole-page sheet view
+- Opens text files straight from VZ-DECK
+Needs a VZ200 or VZ300 with the BennVenn SD loader and 128K.
+I need testers! Because I need a new SD card, so far it has only been run in emulators, so please back up your SD card before you save anything with it. I'd love to know:
+- Are the orange edges steady on a real VZ? If they shimmer, run STYLETST.VZ, press , or . until they settle, and tell me the PHASE number.
+- Can you read the orange on your TV or monitor?
+- Does hi-res work on your mod? I'm especially keen to hear from anyone with the German one.
+Free download, with source code:
+https://github.com/.../vz300-and-microbee.../tree/main/VZ-Ed
+VIBED BY BPM 2026
