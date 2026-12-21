@@ -1,0 +1,2 @@
+So this is the final version of the scroller (maybe). It adds 3 font sizes and support for Australian SHRG 256x192 mode. Works in VZem but haven't tested it on my Junkbox yet. The default message is what Claude decided to add I didn't ask for that. 1-9 speed 0=fast as possible. Enter to start or go back to menu and CTRL to edit text. M for graphics mode, D for Horizontal or Vertical scrolling or Sine, S for font size. It is what it is. .VZ and .asm
+
