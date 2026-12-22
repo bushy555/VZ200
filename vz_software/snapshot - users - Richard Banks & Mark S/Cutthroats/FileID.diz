@@ -1,0 +1,13 @@
+"Cutthroats"
+
+Cutthroats is an interactive fiction computer game written by 
+Michael Berlyn and Jerry Wolper and was published by Infocom in 1984.
+
+If you use the 4MB expansion in VZEm, the wrapper Mark S wrote will 
+cache the discs to it as you play. You can also “force” the cache of 
+all data by typing in $VE anytime during the game. It does a verify 
+of the game data which in turn caches it.
+
+
+
+
