@@ -1,0 +1,70 @@
+Laser310 Demo Tape A.1.1AD5.vz
+F0 7AE9
+DEMO TAPE
+
+Laser310 Demo Tape A.2.8EA4.vz
+F0 7AE9
+WELCOME
+
+Laser310 Demo Tape A.3.56FE.vz
+F0 7AE9
+CHAR SET
+
+Laser310 Demo Tape A.4.358A.vz
+F0 7AE9
+BAR CHART 1
+
+Laser310 Demo Tape A.5.DA1B.vz
+F0 7AE9
+BAR CHART 2
+
+Laser310 Demo Tape A.6.C5CE.vz
+F0 7AE9
+COLOR DEMO
+
+Laser310 Demo Tape A.7.9A89.vz
+F0 7AE9
+GRAPHICS 1
+
+Laser310 Demo Tape A.8.7776.vz
+F0 7AE9
+GRAPHICS 2
+
+Laser310 Demo Tape A.9.F8A5.vz
+F0 7AE9
+PICTURE
+
+Laser310 Demo Tape A.10.C7BF.vz
+F0 7AE9
+KALEIDOSCOPE
+
+Laser310 Demo Tape A.11.B23B.vz
+F0 7AE9
+SONG 1
+
+Laser310 Demo Tape A.12.F5CD.vz
+F0 7AE9
+SONG 2
+
+Laser310 Demo Tape A.13.0F3E.vz
+F0 7AE9
+ST.LINES 1
+
+Laser310 Demo Tape A.14.F822.vz
+F0 7AE9
+ST.LINES 2
+
+Laser310 Demo Tape A.15.6E22.vz
+F0 7AE9
+DRAWING 1
+
+Laser310 Demo Tape A.16.87F2.vz
+F0 7AE9
+DRAWING 2
+
+Laser310 Demo Tape A.17.C5CB.vz
+F0 7AE9 C5CB MARBLES
+
+Laser310 Demo Tape A.18.30AD.vz
+F0 7AE9
+END
