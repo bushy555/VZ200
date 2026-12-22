@@ -1,0 +1,14 @@
+
+Magic Staff.
+============
+https://frederick352.itch.io/search-for-magic-staff-vz200
+
+Q-up,
+A-down,
+O-left,
+P-right,
+SPACE-take item,  
+B -activate items and display treasures.
+
+
+
