@@ -1,6 +1,0 @@
-Hints.
-
-1.Ghosts can die from traps. Some it takes many time.
-2.Teleport on other screen using Q button when you see wall.
-3.Invisible monsters are little visible.
-4.3 lives version have a better ending.
