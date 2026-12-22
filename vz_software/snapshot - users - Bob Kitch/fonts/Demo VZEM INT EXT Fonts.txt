@@ -1,0 +1,21 @@
+VZEM Demo of Binary Fonts. Bob Kitch - 13Nov2022.  
+I have prepared a small 30-minute demo showing how easy it is to make a binary font file (.fnt) 
+from a hex text listing (.txt) of a VZ Pixel Font and display the EXT(ernal) font in Guy’s latest 
+build of VZEM.
+This is all very fast MODE(0) 512-byte screen character set stuff that may be used for displaying text, 
+graphics or animation at maximum 256x192 screen resolution.
+
+1. Unzip the attached and click on the batch file “RUN Hex2 to Bin.BAT” to step through and make 
+   ten binary font files from the font.txt files. Text files may be viewed in Notepad++ and .fnt 
+   files may be viewed in HxD Hex Editor or similar. The listing of “ASCIIHex2TOBin.BAS” may be 
+   an interesting read too to see how a text file is cleaned up to build a binary font file for 
+   the VZ.
+
+2. Fire up VZEM; Load Font (suggest UltModEXT256.fnt) then Load VZ “exttext.vz” and perhaps List 
+   to see how simple this little program is and thoughtfully supplied by Guy in his distro. 
+   Type Run as see various versions of the font displayed using the various capabilities of VZEM. 
+   All ten fonts may be viewed as shown in “Ten Fonts VZ.pdf.
+
+Have No Fear using a VZ - it is all simple stuff!
+
+That’s All Folks
